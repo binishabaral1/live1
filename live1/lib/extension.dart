@@ -6,6 +6,7 @@ void main() {
   String name = "binisha";
   name = name.capitalizeFirstLetter();
   print(name);
+  
 }
 
 extension CapitalizeFirstLetter on String {
