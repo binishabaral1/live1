@@ -73,7 +73,7 @@ class Order {
     items.add(item);
     subtotal += item.getFinalPrice();
   }
-gti
+git 
   void applyTaxFlat() {
     tax = taxCalc.calculateTaxFlat(subtotal);
     total = subtotal + tax;
